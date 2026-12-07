@@ -44,7 +44,7 @@ JPA 기반 도메인 설계의 기본기를 익힌다.
 
 ## 개발 환경
 - Java 17
-- Spring Boot 4.1.1
+- Spring Boot 4.2.0
 - Gradle (io.spring.dependency-management 1.1.7)
 - Spring Data JPA
 - Thymeleaf
