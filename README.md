@@ -1,2 +1,53 @@
-# Study_Spring_JPA_1
-Practice code for Kim Young-han's "Spring JPA 1" lecture
+# Spring Boot JPA 활용 1
+
+인프런 - 김영한, [실전! 스프링 부트와 JPA 활용1 - 웹 애플리케이션 개발](https://www.inflearn.com/course/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8-JPA-%ED%99%9C%EC%9A%A9-1)
+
+## 학습 목표
+요구사항 분석부터 도메인 모델과 테이블 설계, 엔티티 개발까지 거치며
+JPA 기반 도메인 설계의 기본기를 익힌다.
+이어서 회원, 상품, 주문 도메인의 리포지토리와 서비스 계층을 개발하고,
+웹 계층까지 연결한 쇼핑몰 웹 애플리케이션을 직접 만들며
+스프링 부트와 JPA를 활용한 실무형 개발 흐름을 학습한다.
+
+## 다룬 내용
+- 프로젝트 환경설정
+  - 프로젝트 생성, 라이브러리 살펴보기
+  - View 환경 설정 (Thymeleaf)
+  - H2 데이터베이스, JPA와 DB 설정 동작 확인
+- 도메인 분석 설계
+  - 요구사항 분석
+  - 도메인 모델과 테이블 설계
+  - 엔티티 클래스 개발, 엔티티 설계 시 주의점
+- 애플리케이션 구현 준비 (구현 요구사항, 애플리케이션 아키텍처)
+- 회원 도메인 개발 (리포지토리, 서비스, 기능 테스트)
+- 상품 도메인 개발 (엔티티 비즈니스 로직, 리포지토리, 서비스)
+- 주문 도메인 개발
+  - 주문, 주문상품 엔티티 개발
+  - 주문 리포지토리, 서비스 개발
+  - 주문 기능 테스트
+  - 주문 검색 기능 개발
+- 웹 계층 개발
+  - 홈 화면과 레이아웃
+  - 회원 등록, 회원 목록 조회
+  - 상품 등록, 상품 목록, 상품 수정
+  - 변경 감지와 병합(merge)
+  - 상품 주문, 주문 목록 검색, 주문 취소
+
+## 실행 방법
+
+```bash
+./gradlew bootRun
+```
+
+- 애플리케이션: `http://localhost:8080`
+- Codespaces에서는 PORTS 탭의 8080 포트 주소로 접속
+
+## 개발 환경
+- Java 17
+- Spring Boot 4.1.1
+- Gradle (io.spring.dependency-management 1.1.7)
+- Spring Data JPA
+- Thymeleaf
+- H2 Database
+- Lombok
+- GitHub Codespaces (VS Code)
